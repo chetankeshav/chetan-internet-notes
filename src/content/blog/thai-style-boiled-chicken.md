@@ -3,9 +3,14 @@ title: "Thai-Style Boiled Chicken"
 description: "Juicy boiled chicken breast tossed in a spicy Thai-style dressing with garlic, chillies, ginger and coriander — made without oyster sauce or fish sauce."
 pubDate: 2026-11-28T12:35:00Z
 tags: ["recipe", "chicken", "thai", "easy"]
+thumbnail: ./images/thai-style-boiled-chicken.jpg
 ---
 
 Source: [Thai-Style Boiled Chicken Recipe](https://www.instagram.com/reel/Df4fdgHBNr2/) by Gaurav Makkar (@gauravovereats), posted 18 November 2026.
+
+![Thai-Style Boiled Chicken, finished bowl with lime and coriander](./images/thai-style-boiled-chicken.jpg)
+
+*Photo: Gaurav Makkar (@gauravovereats), from the reel.*
 
 ## Summary
 
